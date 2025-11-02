@@ -1,49 +1,49 @@
 # Latest Autobuilds
 
-[linux64-gpl-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n6.1.3-1-ge33b4d8ad6-linux64-gpl-6.1.tar.xz)
+[linux64-gpl-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n6.1.3-1-ge33b4d8ad6-linux64-gpl-6.1.tar.xz)
 
-[linux64-gpl-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.0.3-1-g70ac5c1b9f-linux64-gpl-7.0.tar.xz)
+[linux64-gpl-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.0.3-1-g70ac5c1b9f-linux64-gpl-7.0.tar.xz)
 
-[linux64-gpl-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-7.1.tar.xz)
+[linux64-gpl-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-7.1.tar.xz)
 
-[linux64-gpl-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n8.0-30-g71007e6c12-linux64-gpl-8.0.tar.xz)
+[linux64-gpl-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n8.0-30-g71007e6c12-linux64-gpl-8.0.tar.xz)
 
-[linux64-gpl-shared-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n6.1.3-1-ge33b4d8ad6-linux64-gpl-shared-6.1.tar.xz)
+[linux64-gpl-shared-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n6.1.3-1-ge33b4d8ad6-linux64-gpl-shared-6.1.tar.xz)
 
-[linux64-gpl-shared-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.0.3-1-g70ac5c1b9f-linux64-gpl-shared-7.0.tar.xz)
+[linux64-gpl-shared-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.0.3-1-g70ac5c1b9f-linux64-gpl-shared-7.0.tar.xz)
 
-[linux64-gpl-shared-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-shared-7.1.tar.xz)
+[linux64-gpl-shared-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.1.2-7-g24c44c34dc-linux64-gpl-shared-7.1.tar.xz)
 
-[linux64-gpl-shared-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n8.0-30-g71007e6c12-linux64-gpl-shared-8.0.tar.xz)
+[linux64-gpl-shared-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n8.0-30-g71007e6c12-linux64-gpl-shared-8.0.tar.xz)
 
-[linux64-gpl-shared](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-N-121603-g8a322c956f-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-N-121622-g8e90f150eb-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-N-121603-g8a322c956f-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-N-121622-g8e90f150eb-linux64-gpl.tar.xz)
 
-[linuxarm64-gpl-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.1.2-7-g24c44c34dc-linuxarm64-gpl-7.1.tar.xz)
+[linuxarm64-gpl-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.1.2-7-g24c44c34dc-linuxarm64-gpl-7.1.tar.xz)
 
-[linuxarm64-gpl-shared-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.1.2-7-g24c44c34dc-linuxarm64-gpl-shared-7.1.tar.xz)
+[linuxarm64-gpl-shared-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.1.2-7-g24c44c34dc-linuxarm64-gpl-shared-7.1.tar.xz)
 
-[linuxarm64-gpl-shared](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-N-121603-g8a322c956f-linuxarm64-gpl-shared.tar.xz)
+[linuxarm64-gpl-shared](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-N-121622-g8e90f150eb-linuxarm64-gpl-shared.tar.xz)
 
-[linuxarm64-gpl](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-N-121603-g8a322c956f-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-N-121622-g8e90f150eb-linuxarm64-gpl.tar.xz)
 
-[win64-gpl-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n6.1.3-1-ge33b4d8ad6-win64-gpl-6.1.zip)
+[win64-gpl-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n6.1.3-1-ge33b4d8ad6-win64-gpl-6.1.zip)
 
-[win64-gpl-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.0.3-1-g70ac5c1b9f-win64-gpl-7.0.zip)
+[win64-gpl-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.0.3-1-g70ac5c1b9f-win64-gpl-7.0.zip)
 
-[win64-gpl-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-7.1.zip)
+[win64-gpl-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-7.1.zip)
 
-[win64-gpl-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n8.0-30-g71007e6c12-win64-gpl-8.0.zip)
+[win64-gpl-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n8.0-30-g71007e6c12-win64-gpl-8.0.zip)
 
-[win64-gpl-shared-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n6.1.3-1-ge33b4d8ad6-win64-gpl-shared-6.1.zip)
+[win64-gpl-shared-6.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n6.1.3-1-ge33b4d8ad6-win64-gpl-shared-6.1.zip)
 
-[win64-gpl-shared-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.0.3-1-g70ac5c1b9f-win64-gpl-shared-7.0.zip)
+[win64-gpl-shared-7.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.0.3-1-g70ac5c1b9f-win64-gpl-shared-7.0.zip)
 
-[win64-gpl-shared-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-shared-7.1.zip)
+[win64-gpl-shared-7.1](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n7.1.2-7-g24c44c34dc-win64-gpl-shared-7.1.zip)
 
-[win64-gpl-shared-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-n8.0-30-g71007e6c12-win64-gpl-shared-8.0.zip)
+[win64-gpl-shared-8.0](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-n8.0-30-g71007e6c12-win64-gpl-shared-8.0.zip)
 
-[win64-gpl-shared](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-N-121603-g8a322c956f-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-N-121622-g8e90f150eb-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-01-17-46/ffmpeg-N-121603-g8a322c956f-win64-gpl.zip)
+[win64-gpl](https://github.com/siriume/FFmpeg-Builds/releases/download/autobuild-2025-11-02-18-07/ffmpeg-N-121622-g8e90f150eb-win64-gpl.zip)
